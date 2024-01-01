@@ -1,6 +1,6 @@
 spots store = {
   [id]: {
-    address: '...',
+    address: ...,
     avgRating: 'x',
     city: '...',
     country: '...',
