@@ -1,4 +1,4 @@
-`spots store = {
+spots store = {
   [id]: {
     address: '...',
     avgRating: 'x',
@@ -39,4 +39,4 @@
        }
      ]
    }
-}`
+}
