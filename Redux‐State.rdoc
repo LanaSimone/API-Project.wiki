@@ -1,6 +1,7 @@
+
 spots store = {
   [id]: {
-    address: ...,
+    address: '...',
     avgRating: 'x',
     city: '...',
     country: '...',
@@ -16,10 +17,10 @@ spots store = {
     price: 'xxx',
     state: '...',
     Owner: {
-      id: 'x',
-      firstName: '...',
-      lastName: '...',
-    },
+         id: 'x',
+         firstName: '...',
+        lastName: '...',
+    } ,
     Reviews: [
      [id]: {
        id: 'x',
